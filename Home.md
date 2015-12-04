@@ -15,25 +15,25 @@
 
 Right now, we're trying to wrap our heads around mongo and relational data.  We will have a schema something like this (We don't know, exactly, if it should be three collections or something else.  We're just winging it.).
 
-`Artwork`
-  `ID`
-  `Title`
-  `Description`
-  `Image_id`
-  `Bids [bid_id, bid_id, bid_id, ...]`
+    Artwork
+      ID
+      Title
+      Description
+      Image_id
+      Bids [bid_id, bid_id, bid_id, ...]
 
-`Bid`
-  `ID`
-  `Username`
-  `Amount`
-  `Timestamp`
+    Bid
+      ID
+      User_ID
+      Amount
+      Timestamp
 
-`User`
-  `ID`
-  `username`
-  `email`
-  `blah, blah, blah`
-  `Artworks[artwork_id, artwork_id, artwork_id,...]`
+    User
+      ID
+      Username
+      Email
+      Blah, blah, blah
+      Artworks[artwork_id, artwork_id, artwork_id,...]
 
 **Notes:**
 
